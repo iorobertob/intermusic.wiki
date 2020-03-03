@@ -2,7 +2,7 @@ Files uploaded to the [media repository](https://resourcespace.lmta.lt) can have
 
 COLLECTION_AUTHOR PIECE_EXTRA.extension
 
-Notice that there are 3 areas divided by underscore "_" . 
+Notice that there are areas divided by underscore "_" . 
 
 The first part is agreed to contain the [Collection](https://www.resourcespace.com/knowledge-base/collections-public-and-themes) that the file belongs to. 
 
